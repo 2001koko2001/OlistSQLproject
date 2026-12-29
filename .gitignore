@@ -1,0 +1,27 @@
+# Keep original Kaggle CSVs off GitHub (Exports/*.csv stays tracked)
+Raw Data/
+*.csv.bak
+
+# SQL Server database & backup files
+*.bak
+*.mdf
+*.ldf
+*.ndf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Windows / OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor workspace state
+.vs/
+.vscode/
+
+# Optional: uncomment any line below if you want to keep it private
+# LEARNING_LOG.md
+# *.pbix
+# *.xlsx
