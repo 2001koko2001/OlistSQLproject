@@ -1,27 +1,48 @@
-# Keep original Kaggle CSVs off GitHub (Exports/*.csv stays tracked)
-Raw Data/
-*.csv.bak
+# Local raw datasets (Exports/ and profiling/results/ CSVs stay tracked)
+/Raw Data/
 
-# SQL Server database & backup files
+# Secrets & local environment config
+.env
+.env.*
+!.env.example
+
+# SQL Server databases & backups
 *.bak
+*.trn
 *.mdf
 *.ldf
 *.ndf
+*.bacpac
 
-# Python cache
+# SQL Server Database Project (.sqlproj / SSDT) build outputs
+bin/
+obj/
+*.dacpac
+*.dbmdl
+*.jfm
+*.user
+*.suo
+
+# Python (build_dashboard.py & optional notebooks)
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
 
-# Windows / OS metadata
+# Temporary & Office lock files
+~$*
+*.tmp
+
+# Windows / macOS metadata
 Thumbs.db
-Desktop.ini
+[Dd]esktop.ini
 .DS_Store
 
 # Editor workspace state
 .vs/
 .vscode/
 
-# Optional: uncomment any line below if you want to keep it private
-# LEARNING_LOG.md
+# Optional binary outputs (uncomment if files get large or stay local)
 # *.pbix
 # *.xlsx
